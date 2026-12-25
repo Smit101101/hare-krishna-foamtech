@@ -1,0 +1,71 @@
+.ft {
+  padding: 72px 0 28px;
+  background: var(--ink);
+  color: #bcc7c4;
+}
+.ft-wrap {
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 0 48px;
+}
+.ft-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.3fr;
+  gap: 48px;
+}
+.ft-grid img {
+  margin-bottom: 20px;
+}
+.hk .ft h3 {
+  margin-bottom: 18px;
+  color: #fff;
+}
+.ft-grid button {
+  display: block;
+  padding: 6px 0;
+  text-align: left;
+}
+.ft-contact > a,
+.ft-contact > div {
+  display: flex;
+  gap: 12px;
+  padding: 7px 0;
+}
+.ft-contact svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+  color: #5fc3c9;
+}
+.ft-contact span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ft-grid button:hover,
+.ft-contact a:hover {
+  color: #fff;
+}
+.ft-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 1250px) {
+  .ft-wrap {
+    padding: 0 20px;
+  }
+  .ft-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .ft-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

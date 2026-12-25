@@ -1,0 +1,41 @@
+.fab {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.fab-btn {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  transition:
+    transform 0.2s,
+    opacity 0.3s,
+    visibility 0.3s;
+}
+.fab-btn:hover {
+  transform: translateY(-3px);
+}
+.fab-top {
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  color: #0d2747;
+  opacity: 0;
+  visibility: hidden;
+}
+.fab-top.on {
+  opacity: 1;
+  visibility: visible;
+}
+.fab-wa {
+  width: 56px;
+  height: 56px;
+  background: #27b293;
+  color: #111412;
+}

@@ -1,0 +1,15 @@
+.hk {
+  --ink: #111412;
+  --blue: #2f4884;
+  --aqua: #5fc3c9;
+  --green: #27b293;
+  --deep: #06594a;
+  --taupe: #948684;
+  --mist: #f2f6f5;
+  --rule: #d9e1df;
+  font-family: "Figtree", system-ui, sans-serif;
+  background: #fff;
+  color: #3c4543;
+  line-height: 1.65;
+  font-size: 16px;
+}

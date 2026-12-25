@@ -1,0 +1,86 @@
+.lab {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+.lab > div {
+  margin-top: 6px;
+}
+.err {
+  color: #b91c1c;
+  font-size: 12px;
+}
+.field {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 11px 12px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+.hk .contact-grid {
+  align-items: stretch;
+}
+.hk .big-phone {
+  font-size: 28px;
+  font-weight: 700;
+}
+.hk .form-card {
+  display: flex;
+  flex-direction: column;
+  color: #3c4543;
+}
+.form-card > .g2 {
+  flex: 1;
+  align-content: space-between;
+}
+.hk .form-grid {
+  gap: 18px;
+}
+.hk .send {
+  width: 100%;
+  margin-top: 24px;
+}
+.ct-card {
+  margin-top: 28px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  color: #3c4543;
+  box-shadow: 0 24px 40px -24px rgba(0, 0, 0, 0.45);
+}
+.ct-map {
+  height: 260px;
+  background: #dfe7e5;
+}
+.ct-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.ct-card:hover iframe {
+  filter: none;
+}
+.ct-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px;
+}
+.hk .ct-info p {
+  flex: 1 1 220px;
+  margin: 0;
+  font-size: 0.9rem;
+}
+.ct-info strong {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+.hk #contact .wrap {
+  max-width: 1328px;
+}
